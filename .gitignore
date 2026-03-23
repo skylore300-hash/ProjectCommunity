@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Flask
+instance/*.db
+instance/*.sqlite3
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

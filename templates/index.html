@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alertes & Bons Plans - Communauté</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Alertes & Bons Plans Locaux</h1>
+    <p>Un espace simple pour partager les informations utiles de la communauté.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Projet initialisé</h2>
+      <p>L'application Flask est prête. Vous pouvez maintenant ajouter :</p>
+      <ul>
+        <li>La publication des alertes</li>
+        <li>Le filtre par catégorie</li>
+        <li>Les interactions (likes/commentaires)</li>
+      </ul>
+      <p class="meta">Dernière vérification : {{ now.strftime('%d/%m/%Y %H:%M') }}</p>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
